@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070b1a">
+  <title>年越し・お正月 カウントダウン｜新年まであと何日・何秒？打ち上げ花火リアルタイム時計｜トキヨミ</title>
+  <meta name="description" content="大晦日の年越し・元旦（1月1日 0:00）まであと何日・何時間・何分・何秒かを打ち上げ花火とともにリアルタイム表示！年越しの瞬間にぴったりな無料カウントダウン時計。">
+  <meta name="keywords" content="年越し カウントダウン,大晦日 カウントダウン,お正月 あと何日,新年 カウントダウン,2027 カウントダウン">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://tokiyomi-days.pages.dev/new-year/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="年越し・お正月 カウントダウン｜打ち上げ花火リアルタイム時計｜トキヨミ">
+  <meta property="og:description" content="新しい年のはじまりまで、夜空の花火とリアルタイムで秒読み。">
+  <meta property="og:url" content="https://tokiyomi-days.pages.dev/new-year/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/app.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"年越し・お正月 2027","startDate":"2027-01-01T00:00:00+09:00","endDate":"2027-01-01T23:59:59+09:00","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","location":{"@type":"VirtualLocation","url":"https://tokiyomi-days.pages.dev/new-year/"}}</script>
+</head>
+<body>
+  <canvas id="season-canvas" aria-hidden="true"></canvas>
+  <div class="layer">
+    <header class="wrap topbar">
+      <a class="brand" href="/">⏳ トキヨミ</a>
+      <nav class="topnav"><a href="/">全イベント</a><a href="/christmas/">🎅 クリスマス</a><a href="/new-year/" aria-current="page">🎍 年越し・お正月</a></nav>
+    </header>
+    <main class="wrap">
+      <section class="cinema-card">
+        <span class="theme-pill">NEW YEAR FIREWORKS</span>
+        <h1 id="cd-title">🎍 年越し・お正月まで</h1>
+        <p class="target-date" id="cd-date"></p>
+        <div class="flip-grid" id="flip-board" data-fixed="new-year" aria-live="polite">
+          <div class="flip-cell"><span class="flip-num" id="cd-d">--</span><span class="flip-label">DAYS / 日</span></div>
+          <div class="flip-cell"><span class="flip-num" id="cd-h">--</span><span class="flip-label">HOURS / 時間</span></div>
+          <div class="flip-cell"><span class="flip-num" id="cd-m">--</span><span class="flip-label">MIN / 分</span></div>
+          <div class="flip-cell"><span class="flip-num" id="cd-s">--</span><span class="flip-label">SEC / 秒</span></div>
+        </div>
+        <p class="event-desc" id="cd-desc"></p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+          <button type="button" class="btn-accent" id="share-btn">残り日数をXでシェア</button>
+          <a class="btn-ghost" href="https://suikyo-mikuji.pages.dev/">🎏 新年の水鏡みくじを引く</a>
+          <a class="btn-ghost" href="/">全イベント一覧を見る</a>
+        </div>
+      </section>
+    </main>
+    <section class="seo-band">
+      <div class="wrap">
+        <h2>大晦日の年越し・お正月まであと何秒？</h2>
+        <p>新しい年の幕開け（元旦 午前0時00分）までの残り時間を、打ち上げ花火のアニメーションとともに秒単位で表示しています。年越しそばを食べながら、またはお正月の運試し前にぜひお楽しみください。</p>
+      </div>
+    </section>
+    <footer><div class="wrap"><small>© 2026 トキヨミ（TOKIYOMI）</small></div></footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
